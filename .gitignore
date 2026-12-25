@@ -1,0 +1,12 @@
+build/
+build-gui/
+imgui.ini
+build*/
+*.bak
+gui/old/
+src/old/
+
+build*/
+imgui.ini
+shorts2/*
+!shorts2/credits.txt

@@ -1,0 +1,19 @@
+# credits.txt - lege diese Datei in den Ordner mit deinen Clips.
+# Pro Zeile:  Dateiname | Credit-Text      ('#' am Zeilenanfang = Kommentar)
+# Der Dateiname muss dem Clip-Namen entsprechen; Gross/Klein, Dateiendung und "_" statt Leerzeichen sind egal.
+# Hinweis: Wo "[Autor pruefen]" steht, den Urheber bitte auf der Commons-Dateiseite nachsehen und eintragen.
+# Wenn du einen Clip geschnitten/veraendert hast, haenge "Changes made." / "Zugeschnitten." an die Zeile.
+
+Farmland returned to nature - 4K.webm | "Farmland returned to nature" by Sander van Schie - De Verfilmer, CC BY 3.0 (creativecommons.org/licenses/by/3.0), via Wikimedia Commons
+Purple flowers.webm | "Purple flowers" by YouTube user "Editor" (youtube.com/user/Editor), CC BY 3.0 (creativecommons.org/licenses/by/3.0), via Wikimedia Commons
+Flowers in park.webm | "Flowers in park" by YouTube user "Editor" (youtube.com/user/Editor), CC BY 3.0 (creativecommons.org/licenses/by/3.0), via Wikimedia Commons
+Time-lapse of a flower blooming.webm | "Time-lapse of a flower blooming" by The Nature Box [Autor pruefen], CC BY 3.0 (creativecommons.org/licenses/by/3.0), via Wikimedia Commons
+Penshaw Monument Autumn Sunset.webm | "Penshaw Monument Autumn Sunset" by [Autor pruefen], CC BY 3.0 (creativecommons.org/licenses/by/3.0), via Wikimedia Commons
+Sunset 2011 ( HD ).webm | "Sunset 2011 (HD)" by [Autor pruefen], CC BY 3.0 (creativecommons.org/licenses/by/3.0), via Wikimedia Commons
+Nature Documentary Reel - 2017.webm | "Nature Documentary Reel | 2017" by Michael Pisano, CC BY 3.0 (creativecommons.org/licenses/by/3.0), via Wikimedia Commons
+Close-up of Grass (3).webm | "Close-up of Grass (3)" by Spontaneous Symmetry, CC BY 4.0 (creativecommons.org/licenses/by/4.0), via Wikimedia Commons
+Mount Merapi Landscape.webm | "Mount Merapi Landscape" by Spontaneous Symmetry, CC BY 4.0 (creativecommons.org/licenses/by/4.0), via Wikimedia Commons
+Lithops flower bud growth and first bloom - Time lapse HD video.ogv | "Lithops flower bud growth and first bloom - Time lapse HD video" by yellowcloud (Flickr), CC BY 2.0 (creativecommons.org/licenses/by/2.0), via Wikimedia Commons
+The Ocean A Driving Force for Weather and Climate.webm | "The Ocean: A Driving Force for Weather and Climate", NASA Goddard Space Flight Center, public domain (Credit nicht Pflicht), via Wikimedia Commons
+Amazon Rainforest Brazil Google Earth Timelapse 1984-2018.webm | "Amazon Rainforest Brazil Google Earth Timelapse 1984-2018" by Google Earth, CC BY 3.0 (creativecommons.org/licenses/by/3.0), via Wikimedia Commons. Zugeschnitten.
+I Walked with a Zombie (RKO Radio Pictures, 1943) - Original Theatrical Trailer.webm | "I Walked with a Zombie" Original Theatrical Trailer, RKO Radio Pictures, 1943, public domain in den USA, via Wikimedia Commons. Zugeschnitten.
