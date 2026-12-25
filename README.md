@@ -27,4 +27,7 @@ Die Videoclips sind nicht im Repository enthalten. Ihre Quellen und Lizenzen ste
 
 ## Lizenz
 
-Siehe [`gui/LICENSE`](gui/LICENSE). Für miniaudio gilt [`third_party/LICENSE.miniaudio`](third_party/LICENSE.miniaudio).
+Copyright (c) 2026 toomad.
+
+Dieses Programm ist freie Software unter der GNU General Public License, Version 3 (GPL-3.0-only), siehe [`LICENSE`](LICENSE). Es wird ohne jede Gewährleistung verbreitet.
+Für miniaudio gilt [`third_party/LICENSE.miniaudio`](third_party/LICENSE.miniaudio).
